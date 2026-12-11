@@ -2,6 +2,48 @@
 
 A production-quality, multi-page school website built with **Vue 3**, **TypeScript**, **Vite**, **Tailwind CSS**, **Vue Router** and **Lucide** icons.
 
+[![Aslam School homepage](docs/preview.jpg)](https://aslamschools.vercel.app)
+
+**Live:** https://aslamschools.vercel.app
+
+> Complete front-end. Forms, the parent portal and authentication are simulated in
+> `src/services/api.ts`; there is no server, database or payment integration.
+
+## The problem
+
+A school needs one place where a prospective parent can learn what the school
+teaches, a current parent can check attendance and fees, and staff can publish
+news and events. Most small schools end up with a brochure site that cannot log
+anyone in, plus a separate paper or WhatsApp process for everything else.
+
+This site combines both: the public pages — admissions, academics, faculty,
+news, events, search — and a parent portal with reports, attendance, fees and
+messaging, sharing one design system and one content layer.
+
+## Stack
+
+Vue 3 (Composition API) + TypeScript, Vite, Tailwind CSS, Vue Router (lazy
+routes) and Lucide icons. Content lives in `src/data/*`; every server call is
+funnelled through `src/services/api.ts`, a mock transport that already behaves
+asynchronously so it can be swapped for `fetch` in one place. The full
+architecture and route list are below.
+
+## What I'd do next
+
+1. **Add a real backend.** Replace the mock transport in `api.ts` with a REST or
+   serverless API, starting with admissions and contact, which are pure writes.
+2. **Persist portal data.** Reports, attendance and fees are seeded fixtures; they
+   need to come from the school's records before parents can rely on them.
+3. **Wire a payment provider.** `startFeePayment` is intentionally unimplemented;
+   fees are display-only today.
+4. **Add an editor workflow.** News and events are static content; non-developers
+   need a CMS or admin form to publish without a deploy.
+5. **Test against real content.** Typography and card layouts are tuned for the
+   sample copy; a pass with real names, headlines and photos would surface
+   overflow and truncation cases.
+
+---
+
 ## Getting started
 
 ```bash
