@@ -9,6 +9,14 @@ A production-quality, multi-page school website built with **Vue 3**, **TypeScri
 > Complete front-end. Forms, the parent portal and authentication are simulated in
 > `src/services/api.ts`; there is no server, database or payment integration.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## The problem
 
 A school needs one place where a prospective parent can learn what the school
